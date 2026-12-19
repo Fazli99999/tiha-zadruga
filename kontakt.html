@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiha zadruga | Kontakt</title>
+  <meta name="description" content="Kontaktni obrazec za Tiha zadruga iz kraja Mengeš.">
+  <meta property="og:title" content="Tiha zadruga | Kontakt">
+  <meta property="og:description" content="Pišite organizaciji Tiha zadruga prek obrazca.">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+  <header class="glava">
+    <div class="glava-notri">
+      <a href="index.html" class="ime-strani">Tiha zadruga</a>
+      <nav class="meni">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="preference.html">Preference</a>
+        <a href="kontakt.html" class="trenutna">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+  <main class="vsebina">
+    <form class="obrazec" action="mailto:info@tiha-zadruga.si" method="post">
+      <span class="znacka">Kontakt</span>
+      <h1>Pišite nam</h1>
+      <div class="polje">
+        <label for="ime">Ime</label>
+        <input type="text" id="ime" name="ime" required>
+      </div>
+      <div class="polje">
+        <label for="eposta">E-pošta</label>
+        <input type="email" id="eposta" name="eposta" required>
+      </div>
+      <div class="polje">
+        <label for="sporocilo">Sporočilo</label>
+        <textarea id="sporocilo" name="sporocilo"></textarea>
+      </div>
+      <button type="submit" class="gumb">Pošlji</button>
+    </form>
+  </main>
+  <footer class="noga">
+    <p>Tiha zadruga · Mengeš · Avtor strani: Nejc Oblak</p>
+  </footer>
+</body>
+</html>
